@@ -217,7 +217,7 @@ def number_banner(d, x, y, w, text):
 # ---------------- hero illustrations ----------------
 
 def illo_tariffs(d, x, y, w, h):
-    """Container port under a tariff wall: stacked boxes + big % stamp."""
+    """Container port under a tariff wall: stacked boxes."""
     d.rectangle([x, y, x + w, y + h], fill=(226, 232, 240))
     # sky / sea bands
     d.rectangle([x, y + h - 22, x + w, y + h], fill=(178, 205, 224))
@@ -232,9 +232,6 @@ def illo_tariffs(d, x, y, w, h):
                    fill=(255, 255, 255), width=1)
     # crane hook line
     d.line([x + 150, y, x + 150, y + 8], fill=INK, width=2)
-    # big red tariff stamp
-    d.rectangle([x + w - 96, y + 6, x + w - 8, y + 30], outline=RED, width=3)
-    d.text((x + w - 90, y + 8), "40%", font=SANS_B(20), fill=RED)
 
 
 def illo_kuwait(d, x, y, w, h):
